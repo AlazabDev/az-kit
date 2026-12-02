@@ -1,0 +1,1290 @@
+{
+  "name": "ALAZAB Digital Assets",
+  "version": "1.0.0",
+  "colors": {
+    "navy": "#030957",
+    "gold": "#FFB900",
+    "white": "#FFFFFF"
+  },
+  "count": 213,
+  "assets": [
+    {
+      "path": "AzFonts/Arabic/AzEmberArabic_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 105688,
+      "sha256": "d29fafbeffb1845a0685972f51a197536094f9a8da02b98ff5f9a5f46ce6c40d"
+    },
+    {
+      "path": "AzFonts/Arabic/AzEmberArabic_Md.ttf",
+      "category": "AzFonts",
+      "bytes": 107484,
+      "sha256": "aa38569373dbd9dfaaf555e3fddedd263b5b624008744f3f5454141eff257d59"
+    },
+    {
+      "path": "AzFonts/Arabic/AzEmberArabic_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 104024,
+      "sha256": "e0dfb939afe9fd4866e56a40a2e61304bc0d94649fc41bc9a74f21e1d96206cd"
+    },
+    {
+      "path": "AzFonts/Bookerly/Bookerly-Bold.ttf",
+      "category": "AzFonts",
+      "bytes": 446684,
+      "sha256": "1891ef97a20936f202b5c099bb2ed1556cce23585dd19761ded04e612fe52fce"
+    },
+    {
+      "path": "AzFonts/Bookerly/Bookerly-BoldItalic.ttf",
+      "category": "AzFonts",
+      "bytes": 451448,
+      "sha256": "029424e0715dbce8502a156b6df84533dcca3b93097782431c3058a5f1ac3445"
+    },
+    {
+      "path": "AzFonts/Bookerly/Bookerly-Italic.ttf",
+      "category": "AzFonts",
+      "bytes": 452208,
+      "sha256": "5593177f8fd157edf935f84df3b8c2747ee8327804ee2fd626c7e822261c3308"
+    },
+    {
+      "path": "AzFonts/Bookerly/Bookerly-Regular.ttf",
+      "category": "AzFonts",
+      "bytes": 450048,
+      "sha256": "5db64039fd7cfe1eca01fec76814aa2c6191bc627e53e2c67e8acc9e88bf8c73"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_Bd-7128fe2b.ttf",
+      "category": "AzFonts",
+      "bytes": 106528,
+      "sha256": "7128fe2b7f59bfaec92629a52cb68685173323ccfd3e4b22cb33dd8860a2e5e7"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 106368,
+      "sha256": "c19ea55f57d100245043b8380fc10d1cada3ff671c6e7143d1748a51de83d273"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_BdIt-b7367a2e.ttf",
+      "category": "AzFonts",
+      "bytes": 115708,
+      "sha256": "b7367a2ea85c7899d565164734586e96daf62962db3881975df867abb759041a"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_BdIt.ttf",
+      "category": "AzFonts",
+      "bytes": 115544,
+      "sha256": "6c9708a65850b529e4849820d08795b1eb4024d130c32a850db79c2e3ac85591"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_It-13b83cf7.ttf",
+      "category": "AzFonts",
+      "bytes": 116140,
+      "sha256": "13b83cf777196a37d897c1d4bb543807c7f627afc91b318c2358fe8aa45e18c2"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_It.ttf",
+      "category": "AzFonts",
+      "bytes": 115980,
+      "sha256": "966cf60bc9dbec6f6ad0e160dd3be11868a806f201e73b66597ce05f4bd40f5e"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_Rg-9a6d2941.ttf",
+      "category": "AzFonts",
+      "bytes": 105428,
+      "sha256": "9a6d2941bd2c722106b5fab1ee63430bdf1631a37aaae97d4665904358b3fbca"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyDisplay_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 105268,
+      "sha256": "d08f0ccf21e647ef2b370f9cceeec74b4b07f8372c6d6ddfc5e30bf5a80df6bf"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyLCD_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 315996,
+      "sha256": "367a28ceb9b2c79dbe5956624f023a54219d89f31d6d2e81e467e202273d40da"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyLCD_BdIt.ttf",
+      "category": "AzFonts",
+      "bytes": 327772,
+      "sha256": "d975e3260e26f1b33fc50b00540caece84a0800e9bc900922cf200645e79693f"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyLCD_It.ttf",
+      "category": "AzFonts",
+      "bytes": 314588,
+      "sha256": "6e364837e08fa89c0fed287a13c7149567ab5657847f666e45e523ecc9c7820b"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyLCD_Lt.ttf",
+      "category": "AzFonts",
+      "bytes": 128284,
+      "sha256": "961a78b890d09a984d280475d32dca53f161537a6addf7003fe855c725197d3c"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyLCD_LtIt.ttf",
+      "category": "AzFonts",
+      "bytes": 131104,
+      "sha256": "44a65062d2fea7ca660c07dd4b7dddc72935405c91fd7aaa8708b7c2c50cc6f1"
+    },
+    {
+      "path": "AzFonts/Bookerly/BookerlyLCD_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 313144,
+      "sha256": "1db94d4ab763f812b3fe505c02cdeb0927251c118cc65322be23eb93a70eafd7"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 104048,
+      "sha256": "31bdf288ef7c256ffb669014da03e8b7fb3542f622317c5874cf26db5a9865ec"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_BdIt.ttf",
+      "category": "AzFonts",
+      "bytes": 104532,
+      "sha256": "8cd3226f4a9ffe1d2689883fbc163ba31cd99bcd2d7c37ed22259b20b15ca9a6"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_Lt.ttf",
+      "category": "AzFonts",
+      "bytes": 102344,
+      "sha256": "1a8caf72eb5b6f222f56d716715fec714e94ac8062f2bb445099aca8c95d9c42"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_LtIt.ttf",
+      "category": "AzFonts",
+      "bytes": 105000,
+      "sha256": "4053a6e2cb5480f6bd019c7af0a96a6f59b18ca65d7225ace1ac0b8d479637bc"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 104684,
+      "sha256": "5fb8806ab020c366fe46cb10f640bea81602cc1c52c6213d4ccc268fa65895d3"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_RgIt.ttf",
+      "category": "AzFonts",
+      "bytes": 105028,
+      "sha256": "713077bc9331cad0bbfeac36a3fe2286065d9ed22ae05e3775fb9aa25616d0bb"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_Th.ttf",
+      "category": "AzFonts",
+      "bytes": 102068,
+      "sha256": "7214cc42691d982f5d53fee8924bbf9693a473ad44e49f0f2ae101749c1b718c"
+    },
+    {
+      "path": "AzFonts/Condensed/AzEmberCdRC_ThIt.ttf",
+      "category": "AzFonts",
+      "bytes": 105132,
+      "sha256": "d7f25dc180fd07f8623fc6b0feac23986f40f5792f33a8e09001da7181e3fe35"
+    },
+    {
+      "path": "AzFonts/Display/AzEmberDisplay_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 139632,
+      "sha256": "af0c22e5b668e1217c23b6ed171af9107a22e4f191c7469c538cb7887f352553"
+    },
+    {
+      "path": "AzFonts/Display/AzEmberDisplay_He.ttf",
+      "category": "AzFonts",
+      "bytes": 142268,
+      "sha256": "c7f0279fa3106245c075e4fbe1417bcd5a7ab0b0d656cc690ba64dbf4f017c10"
+    },
+    {
+      "path": "AzFonts/Display/AzEmberDisplay_Lt.ttf",
+      "category": "AzFonts",
+      "bytes": 132808,
+      "sha256": "a22806c4a7b779930f6b67d68ad2cdc817c1f9c84953f07d5212b400ca29db4d"
+    },
+    {
+      "path": "AzFonts/Display/AzEmberDisplay_Md.ttf",
+      "category": "AzFonts",
+      "bytes": 136544,
+      "sha256": "53585f6b45c1612911c0d032f4477bf554b55e735f2bb3a59fe629a726970166"
+    },
+    {
+      "path": "AzFonts/Display/AzEmberDisplay_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 135212,
+      "sha256": "e8c567a352f290e1cffabe75f03660559d871a255b4579f2fa9e866b8d32a8e6"
+    },
+    {
+      "path": "AzFonts/Duospace/AzEmberDuospace_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 90044,
+      "sha256": "853e68e7a56731db8b3b5e54a81982c7512eff3eb1a994df7f82a132912e1cdf"
+    },
+    {
+      "path": "AzFonts/Duospace/AzEmberDuospace_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 88124,
+      "sha256": "5ac41b6fe32b37de064f6cc31f6b1f4501e16cd6d4f6d4ba56b2bf242e96d02a"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber-Md.ttf",
+      "category": "AzFonts",
+      "bytes": 162892,
+      "sha256": "a503bba4523049da45b5d44841d56afb825fb4242b6d6050fa89d5eabc7b1372"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber-MdIt.ttf",
+      "category": "AzFonts",
+      "bytes": 170292,
+      "sha256": "31d92476497f2aa728d6dba7cba4c1baf997e6a18a90abb41dd642a9e620fa41"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Bd-53221bb1.ttf",
+      "category": "AzFonts",
+      "bytes": 103744,
+      "sha256": "53221bb15cc0dab8786c0f19f4ef1cf64b8847a06e0e37ca93f11f3eb95dcd99"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 105504,
+      "sha256": "5a30056fdf815ef8ee436c47d3db8954ef4fac96622de9369bd86887480fcbef"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_BdIt-74d1c9db.ttf",
+      "category": "AzFonts",
+      "bytes": 104232,
+      "sha256": "74d1c9dbda45ed43acb31107b977791458f2061502741028418726dcbb815057"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_BdIt.ttf",
+      "category": "AzFonts",
+      "bytes": 104176,
+      "sha256": "b17ba162c0ab4e06e1a72f0ed4f03a262425bf8178ec75734bd3a5cf576cc046"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_He.ttf",
+      "category": "AzFonts",
+      "bytes": 100120,
+      "sha256": "2e4f91e4755702a1ec8a9dd70f45be9913562f9332d8d35514581c21fa1abb8f"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_HeIt.ttf",
+      "category": "AzFonts",
+      "bytes": 98872,
+      "sha256": "d11d7d731ca4b9b1e8a2242b521c4d6cc08bde218ece20c54431e120fa26ae87"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Lt-aae090ae.ttf",
+      "category": "AzFonts",
+      "bytes": 104104,
+      "sha256": "aae090aefd692a1f590f51f7b915b0ae11b5f345221b05211d5156b60ff75b3e"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Lt.ttf",
+      "category": "AzFonts",
+      "bytes": 103336,
+      "sha256": "6c5d221461891592f98bd419e7a3f54cc58d4df28bdfc26a97abf2f2e504246d"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_LtIt-a26c80c5.ttf",
+      "category": "AzFonts",
+      "bytes": 104616,
+      "sha256": "a26c80c5fa70341d7ad566e22b3c376b3ab0c57c5267b45483e438c0e1bc46c9"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_LtIt.ttf",
+      "category": "AzFonts",
+      "bytes": 104584,
+      "sha256": "438602aaa1e1b5a7ab500e16b88fd085aa7e48cc8a489ada298058f270962597"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Rg-8d001762.ttf",
+      "category": "AzFonts",
+      "bytes": 106076,
+      "sha256": "8d001762907d743767f1af5c3398fd97d1be7aed3cb7c819a500156c49524484"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 105996,
+      "sha256": "7797072525167a090b3a4b4c5784dfabec4bf43f2bb7493dae07f767a5d31ef2"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_RgIt-f88dc63d.ttf",
+      "category": "AzFonts",
+      "bytes": 105072,
+      "sha256": "f88dc63d339acd081fa476a4028152ee5bdf4b3f50f15e9a386db4abad4ac363"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_RgIt.ttf",
+      "category": "AzFonts",
+      "bytes": 104800,
+      "sha256": "c72be4bc1d075e704109808f6d62ed9f0301845616459a199a9f483e15bb8de7"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Th-3fb140e2.ttf",
+      "category": "AzFonts",
+      "bytes": 105260,
+      "sha256": "3fb140e2f728ab9836c040669cb9fc66ceca527b30a00959b78614025b89fa0d"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_Th.ttf",
+      "category": "AzFonts",
+      "bytes": 104000,
+      "sha256": "b53bd6c72808a6d0f212e8bb3a256bf354c91e57d4b8b711919dd990d6624c8d"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_ThIt-f4eaaa83.ttf",
+      "category": "AzFonts",
+      "bytes": 103756,
+      "sha256": "f4eaaa83b1f9b2346d23de3faa4971f9be4e02b93fcc4653fbc96c2ecaac035d"
+    },
+    {
+      "path": "AzFonts/Ember/AzEmber_ThIt.ttf",
+      "category": "AzFonts",
+      "bytes": 106116,
+      "sha256": "07c6b503b0341a47a68de089a55ba741cd1800e80f714035e5aca53cc294459b"
+    },
+    {
+      "path": "AzFonts/Mono/AzEmberMono_Bd.ttf",
+      "category": "AzFonts",
+      "bytes": 88684,
+      "sha256": "882376f75496074e2ca12b90545cfd8547c596b8f84d77315d94c585151c0d32"
+    },
+    {
+      "path": "AzFonts/Mono/AzEmberMono_Rg.ttf",
+      "category": "AzFonts",
+      "bytes": 86608,
+      "sha256": "36926e8d0bd409870136802075f0dd4dadde68fd32b22430bf9d81bd253ed7c9"
+    },
+    {
+      "path": "AzFonts/NOTICE.md",
+      "category": "AzFonts",
+      "bytes": 418,
+      "sha256": "7235de64d0e1ff86bbe1ba5201c260f29af1563e6f2b9a2d6bcf8d9596834880"
+    },
+    {
+      "path": "AzFonts/ThirdParty/Cabin.ttf",
+      "category": "AzFonts",
+      "bytes": 153656,
+      "sha256": "6f2a3de7b5afb924fa3ad9cc5703579e5ecade24bca35760482509308dc761ce"
+    },
+    {
+      "path": "AzFonts/ThirdParty/CabinLtalic.ttf",
+      "category": "AzFonts",
+      "bytes": 143320,
+      "sha256": "ea5e5850ee48e89c18f133b8139b483921efe2fe51defdcea59e65e0742fe058"
+    },
+    {
+      "path": "AzFonts/ThirdParty/GE-Bold.otf",
+      "category": "AzFonts",
+      "bytes": 20880,
+      "sha256": "c0c9a3b7671351572b0279236f75e123f451ac9181dca06353b263c3b6303e14"
+    },
+    {
+      "path": "AzFonts/ThirdParty/SansFlex.ttf",
+      "category": "AzFonts",
+      "bytes": 3997148,
+      "sha256": "2510a8b7a24beb1fe8163e9a49813ccfe96b5453444b9443d42665ca4fa320c9"
+    },
+    {
+      "path": "AzFonts/ThirdParty/SansMono.ttf",
+      "category": "AzFonts",
+      "bytes": 1707908,
+      "sha256": "47d856141683450ee297592b27be447eb5141c68516e5e0e748c66b6e0a54afe"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_Bd.eot",
+      "category": "AzFonts",
+      "bytes": 33702,
+      "sha256": "87fd3cabdd1a323324a5cff7465ea45d3edb041e20411895e22dfa032671c36d"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_BdIt.eot",
+      "category": "AzFonts",
+      "bytes": 35969,
+      "sha256": "dec3e0d77bc61922ea769591667f523241a6c32cc80ee5e4fe5680b0c7c0de9d"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_Lt.eot",
+      "category": "AzFonts",
+      "bytes": 34529,
+      "sha256": "b8c89a58e78a95b72f0934021d436824663a4e412af324ac14c58ab5f7a7a419"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_LtIt.eot",
+      "category": "AzFonts",
+      "bytes": 36437,
+      "sha256": "243f21a6fb60543004fbb1e1d0daeae7ac09cc36e323dabeffdb5f285695215c"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_Rg.eot",
+      "category": "AzFonts",
+      "bytes": 33589,
+      "sha256": "408fa373fc10cd58825c9130bc670cf11f32167f658f8a3e60a39c1bfdab10d6"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_RgIt.eot",
+      "category": "AzFonts",
+      "bytes": 36071,
+      "sha256": "5e14703bda55ed4a947d63f2ad7ac927d503360fecf6bfe51a160d77d34a31a2"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_Th.eot",
+      "category": "AzFonts",
+      "bytes": 33465,
+      "sha256": "f8c9e54b595bf7db4c7965b88f8968b52f7b32c449358c6a6e3153e2c4f3ac1c"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberCd_W_ThIt.eot",
+      "category": "AzFonts",
+      "bytes": 35411,
+      "sha256": "c4d76398e28a57c53b77fb96d401f8ddafc5395ceb13fe5b80f41cc1bd1b8f62"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberDisplay_W_Bd.eot",
+      "category": "AzFonts",
+      "bytes": 48935,
+      "sha256": "a11c32f413d879b1efb1d75371b004182637413f40e28191ab7be2328d108dd1"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberDisplay_W_He.eot",
+      "category": "AzFonts",
+      "bytes": 51430,
+      "sha256": "54efe594707eda16c20d0701c415de44fe70566b3504da4211245bb83fed04db"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberDisplay_W_Lt.eot",
+      "category": "AzFonts",
+      "bytes": 47904,
+      "sha256": "1769cf3966892b916dd8d99c2575e44fffd987ae5ccb9433c8897e786f8cc75c"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberDisplay_W_Md.eot",
+      "category": "AzFonts",
+      "bytes": 49558,
+      "sha256": "249f4ce8241702685266b484133ac9b8b3f17b90251528f4e133185dfbad7c9a"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberDisplay_W_Rg.eot",
+      "category": "AzFonts",
+      "bytes": 49059,
+      "sha256": "56842e254982757ef6454babe1d0803b5e22c9e5f2f6ff106dc0b86479008e08"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberDuospace_W_Bd.eot",
+      "category": "AzFonts",
+      "bytes": 37327,
+      "sha256": "8406022e249205164d0b55fc601a9de9c4c673a1ed8acead3dc91faf0f2bb4bf"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberDuospace_W_Rg.eot",
+      "category": "AzFonts",
+      "bytes": 36161,
+      "sha256": "556de4c1e248cabc46e5a93d34d74150131270a43ced974879f4eb43f49e793e"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberMono_W_Bd.eot",
+      "category": "AzFonts",
+      "bytes": 37113,
+      "sha256": "12a06eb357645f3473cdd569d957a23521e42cc666dd2f4937b31a9234b90909"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmberMono_W_Rg.eot",
+      "category": "AzFonts",
+      "bytes": 35840,
+      "sha256": "754c57cbea67c6936eccb5e977b0165dccbc660f1c6d07ced31844226ba41b94"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_Bd.eot",
+      "category": "AzFonts",
+      "bytes": 83786,
+      "sha256": "40c246e01ef0e2693ff4f65f59e9ce178415e44ce6a16f17b619d81601926f21"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_BdIt.eot",
+      "category": "AzFonts",
+      "bytes": 79117,
+      "sha256": "ceaa5662d2e8a410953f96ef4921bcf9d937463ef1854f437d92c0472f3f2b89"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_He.eot",
+      "category": "AzFonts",
+      "bytes": 34429,
+      "sha256": "faa4d86d495580887bf04e045423a825b954872a194babde85087d84f1be55b9"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_HeIt.eot",
+      "category": "AzFonts",
+      "bytes": 35773,
+      "sha256": "c5a72e256bea9615dc71497b5a1aad366a1c6dff638463b1bdf9deb4e2654686"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_Lt.eot",
+      "category": "AzFonts",
+      "bytes": 33364,
+      "sha256": "e96b4c49abf97358e654a98ddc86e2bd3fe5134c42cdc8a358ce628aef99e93a"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_LtIt.eot",
+      "category": "AzFonts",
+      "bytes": 35236,
+      "sha256": "016087a064b3126ab62a85ea822add8ee085b9e87559177ccb1f02589aa510de"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_Rg.eot",
+      "category": "AzFonts",
+      "bytes": 83763,
+      "sha256": "6847ec567bf5b5964f823b0e207f5392f1078293079197a7a84b84920881329b"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_RgIt.eot",
+      "category": "AzFonts",
+      "bytes": 88066,
+      "sha256": "0df469b733ac1f67b684b9958c65d0b2173e445d9686ffc0067593e5e6b783d6"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_SBd.eot",
+      "category": "AzFonts",
+      "bytes": 34643,
+      "sha256": "73436ec8006caed4bbff821647f390265ce41b54241827ff0d60fb1707ea8294"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_SBdIt.eot",
+      "category": "AzFonts",
+      "bytes": 36308,
+      "sha256": "265671f63570437f42ffc6b51c72239d81d892a83dc92f2da0a15b0aa1f8cbc7"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_Th.eot",
+      "category": "AzFonts",
+      "bytes": 33912,
+      "sha256": "72d9cbf52b0f0650de7d81b1cbcbe52ba1b55ab72c6410e010aedb567088a40b"
+    },
+    {
+      "path": "AzFonts/Web/eot/AzEmber_W_ThIt.eot",
+      "category": "AzFonts",
+      "bytes": 36454,
+      "sha256": "0e70977bf9327f56f2bccf7d862137001cf5088ff9aeee41040365b306ff418f"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyDisplay_W_Bd.eot",
+      "category": "AzFonts",
+      "bytes": 40463,
+      "sha256": "3dc6bc3cea977ddb4e8d1431f4162de83da36833cff2316009497c8a722b9465"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyDisplay_W_BdIt.eot",
+      "category": "AzFonts",
+      "bytes": 47263,
+      "sha256": "5bc1e76690d956528ac5db67753644c7695ef88308821caefa621d659d2d0f08"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyDisplay_W_It.eot",
+      "category": "AzFonts",
+      "bytes": 46430,
+      "sha256": "5f915ac3271bfd02e8e6f92c5aa43aa32126267a40e08ad3904ae5ef4fe47837"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyDisplay_W_Rg.eot",
+      "category": "AzFonts",
+      "bytes": 39972,
+      "sha256": "94b7e8552095ab80cd656940155fcb3885d5ae41022258cdf63db8917fbe9cd7"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyLCD_W_Bd.eot",
+      "category": "AzFonts",
+      "bytes": 178383,
+      "sha256": "568e66c1424f5a57f254334a64807893eab9ca0f191b6d71e054f53ec0177157"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyLCD_W_BdIt.eot",
+      "category": "AzFonts",
+      "bytes": 177635,
+      "sha256": "b9e3fa0e6c4f84b8d27e8fa591088c07d8da3c48073e69bcd7727534a464978e"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyLCD_W_Lt.eot",
+      "category": "AzFonts",
+      "bytes": 47349,
+      "sha256": "4faa8278da3766452c43e47a1f99863dbb30ef12e8c386e789c341a23ed8d448"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyLCD_W_LtIt.eot",
+      "category": "AzFonts",
+      "bytes": 49653,
+      "sha256": "bb339a39e064fe626388d98485d093a1ea055476dae636bcff6acba99a53a817"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyLCD_W_Rg.eot",
+      "category": "AzFonts",
+      "bytes": 177115,
+      "sha256": "39c6789b5f319cdbfca6f14e5b80ac42a7630acfd50ba82e5e026c235924fd53"
+    },
+    {
+      "path": "AzFonts/Web/eot/BookerlyLCD_W_RgIt.eot",
+      "category": "AzFonts",
+      "bytes": 190205,
+      "sha256": "2b54dbeb8efd806925194111f0401dd34650721be718d078808a1572519daaed"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_Bd.woff",
+      "category": "AzFonts",
+      "bytes": 36212,
+      "sha256": "c15c8c6aa018677873a894faa3581293e0f0cf8e181799ece409f6fd16ca354f"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_BdIt.woff",
+      "category": "AzFonts",
+      "bytes": 38588,
+      "sha256": "9dbcfc0ba8d35a02127e4ed4635c44bbcdcf3be36083fca2e4354a6fdf5c9cf6"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_Lt.woff",
+      "category": "AzFonts",
+      "bytes": 37012,
+      "sha256": "4b88d44c074e3753ed56a8475f589e6d3582f41444015e794fa6673d181aa8f2"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_LtIt.woff",
+      "category": "AzFonts",
+      "bytes": 39236,
+      "sha256": "09583590091ce9a72f9edb8325703bb5bc51f2e431991080b7f82a130c744606"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_Rg.woff",
+      "category": "AzFonts",
+      "bytes": 36188,
+      "sha256": "224744a0ef322ec1d512b44e0de02d87901dd3900891505ed68a3ccf735b1089"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_RgIt.woff",
+      "category": "AzFonts",
+      "bytes": 38796,
+      "sha256": "c3fac137c9c281181ae435436b21bcdaf842303e788bda16280b5ec28165aad4"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_Th.woff",
+      "category": "AzFonts",
+      "bytes": 36052,
+      "sha256": "a86beed01aa6cd8a5bbd266a07e365f826bc8203ccfe6e04b7bc02bc49a80b98"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberCd_W_ThIt.woff",
+      "category": "AzFonts",
+      "bytes": 38340,
+      "sha256": "47f9fed9b0fdd342a390a3369a065652dd570542d6fb0c4cedd5c9a73d9a4ad7"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberDisplay_W_Bd.woff",
+      "category": "AzFonts",
+      "bytes": 53732,
+      "sha256": "8a8f2683fafe78b078ca8e6b50b4553163eccfc3cb7110908d9ce71f198dae91"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberDisplay_W_He.woff",
+      "category": "AzFonts",
+      "bytes": 55980,
+      "sha256": "eae8ca8a90d63ad5f8f412a29245a48efdaa646c5b9687abc8437b96480fe4b8"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberDisplay_W_Lt.woff",
+      "category": "AzFonts",
+      "bytes": 52596,
+      "sha256": "782d7843192426e86041de28a6a3c0187a4fd54a97ca3a37019684e7b26151f1"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberDisplay_W_Md.woff",
+      "category": "AzFonts",
+      "bytes": 54004,
+      "sha256": "af9e5f1813e0c448a45184be8c89c33c5342b79db58c56ff7dcfac1876296017"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberDisplay_W_Rg.woff",
+      "category": "AzFonts",
+      "bytes": 53488,
+      "sha256": "6ec6e2dffe5d6652f29c280d8e9330034e745d98ac5a85678c496e188c4ee282"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberDuospace_W_Bd.woff",
+      "category": "AzFonts",
+      "bytes": 42108,
+      "sha256": "b9b64373bf40703ca1e96e2a3c89c52dd7434a00658483f2660e53eb8725c593"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberDuospace_W_Rg.woff",
+      "category": "AzFonts",
+      "bytes": 40832,
+      "sha256": "6bb4d3c60d4b565d6c7a67b18b333a84bcae22469c78228561cab2f120296141"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberMono_W_Bd.woff",
+      "category": "AzFonts",
+      "bytes": 41916,
+      "sha256": "4baeee7674ac1249c4daa247b3b0e41369e9fda56d16c95b5aa0876dc657fe34"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmberMono_W_Rg.woff",
+      "category": "AzFonts",
+      "bytes": 40552,
+      "sha256": "308e518c2d8c635c08e0b4abcf7ae6d63514e2ab2971e34f526a15af724bfc2e"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_Bd.woff",
+      "category": "AzFonts",
+      "bytes": 88860,
+      "sha256": "5fb36a700ed0816c12bd3ff58ee3971db87b0cb68c2921a658b9a1ee4ed7798d"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_BdIt.woff",
+      "category": "AzFonts",
+      "bytes": 84236,
+      "sha256": "fba7251eb0ccee4646ade484179e05f51f90dc6d1df550c16f56301b074a362a"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_He.woff",
+      "category": "AzFonts",
+      "bytes": 37068,
+      "sha256": "2d1f237f84e441f6dead40e3be4c8e409a26df87019f8115c61bcf7f6de8697c"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_HeIt.woff",
+      "category": "AzFonts",
+      "bytes": 38652,
+      "sha256": "64b9a934605d99484bfd9d35910936159e7f9b71e3a515cb52350b9dbaa89312"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_Lt.woff",
+      "category": "AzFonts",
+      "bytes": 36172,
+      "sha256": "c1b7455dc1b77b7993f051924d3af9f3e6127a7dc302c753046805c06fcd45df"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_LtIt.woff",
+      "category": "AzFonts",
+      "bytes": 38200,
+      "sha256": "fff8d72aa6e61a4d7004b015e9827e3b68898166bc4e463cf37bd1e6bfca4032"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_Rg.woff",
+      "category": "AzFonts",
+      "bytes": 88588,
+      "sha256": "82568111cab43ae2a667258391aa998df6b53e672dfc315d57ba66c9bbeec610"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_RgIt.woff",
+      "category": "AzFonts",
+      "bytes": 93052,
+      "sha256": "6bd530f55c6b9d01c91e517d7c33ac2a2d50400ed2da4051a965d008870351f1"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_SBd.woff",
+      "category": "AzFonts",
+      "bytes": 37332,
+      "sha256": "a8456bfcd82bafd32b34d575089583a528395195e332cf6730f8031401ea42bb"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_SBdIt.woff",
+      "category": "AzFonts",
+      "bytes": 39148,
+      "sha256": "c41941106622c61bdcf6998729382b3c2e590c3b03c91d9b050c267c887390ac"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_Th.woff",
+      "category": "AzFonts",
+      "bytes": 36772,
+      "sha256": "5d984657871d60c3ea643b4d1b3ceefa7cf006d2e615558c6a5c6c79c01645b7"
+    },
+    {
+      "path": "AzFonts/Web/woff/AzEmber_W_ThIt.woff",
+      "category": "AzFonts",
+      "bytes": 39352,
+      "sha256": "f30ac16b7ebbd1060bafa3f9fe21af3bdd9ac84e436669963502183be6dd3d22"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyDisplay_W_Bd.woff",
+      "category": "AzFonts",
+      "bytes": 43576,
+      "sha256": "ddaf623035406d0534a8d969f68ec9b0b5d05cf7deb4dd5912afbaf2ebddb6e0"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyDisplay_W_BdIt.woff",
+      "category": "AzFonts",
+      "bytes": 50316,
+      "sha256": "e53fee61aef28fa100d66130cd6d712763e851e538c38685bcc5ab3af1b4659d"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyDisplay_W_It.woff",
+      "category": "AzFonts",
+      "bytes": 49592,
+      "sha256": "1da6ba6700b6b8615ad450e76d9ad573b61aeae3b00af1998ebe1e9246992a96"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyDisplay_W_Rg.woff",
+      "category": "AzFonts",
+      "bytes": 43016,
+      "sha256": "af0fcad80d3f2f02fe6047c72666227c3b32c876e5b99894e3e79a43f66387dc"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyLCD_W_Bd.woff",
+      "category": "AzFonts",
+      "bytes": 210008,
+      "sha256": "2510b6febd6594780228dab1edd4edee59c390c0c91cb5d12739144a37cffb71"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyLCD_W_BdIt.woff",
+      "category": "AzFonts",
+      "bytes": 209232,
+      "sha256": "a72b0186a3251bc4a7c0ff871c407a1dcda75ea0648c1f3e66946e31d31b5320"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyLCD_W_Lt.woff",
+      "category": "AzFonts",
+      "bytes": 50240,
+      "sha256": "e8439bc005a007a19be7674a2a46b9d0cd756678673b215044eafae31b2d429f"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyLCD_W_LtIt.woff",
+      "category": "AzFonts",
+      "bytes": 52228,
+      "sha256": "7d7150c44201fe06811fddd1e061ddc349623240f26ff951de4cb9806fe5e6bf"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyLCD_W_Rg.woff",
+      "category": "AzFonts",
+      "bytes": 209672,
+      "sha256": "d9bb3038a1521f08faabe5a36af24b6a683b2642a9f040487df18478e0f3928a"
+    },
+    {
+      "path": "AzFonts/Web/woff/BookerlyLCD_W_RgIt.woff",
+      "category": "AzFonts",
+      "bytes": 222004,
+      "sha256": "eeeffd23d9519f55133f61d3bff81962d693810d9c7849881a829f8e03b70ba6"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_Bd.woff2",
+      "category": "AzFonts",
+      "bytes": 28332,
+      "sha256": "9c0767e0bcf37682d586534e83c670975a3f6e8bf0d676603c4afea269cd4e41"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_BdIt.woff2",
+      "category": "AzFonts",
+      "bytes": 30092,
+      "sha256": "88507b2a173ac8e71b8e1958e6bab4de3a7e7a153116e6d7d7dbe7c648e1324a"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_Lt.woff2",
+      "category": "AzFonts",
+      "bytes": 28872,
+      "sha256": "de09a2a3f7197086408a6a7952c342e164711c0a720015d35e142c17c859d7fd"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_LtIt.woff2",
+      "category": "AzFonts",
+      "bytes": 30388,
+      "sha256": "97db2e8e92e1c15afb082f6cd3b33efd60bfdc1545e0e6dd750e4690c2f62fe5"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_Rg.woff2",
+      "category": "AzFonts",
+      "bytes": 28264,
+      "sha256": "6dc3006cf044f0e846b6b4f1341f2e814597794bd3575fcc96b59015b72d4ea4"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_RgIt.woff2",
+      "category": "AzFonts",
+      "bytes": 30044,
+      "sha256": "cd3706bb2893bfe74d3a6abc069ef877f19f1004f2e0351ba5377bc4fc1589b7"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_Th.woff2",
+      "category": "AzFonts",
+      "bytes": 27952,
+      "sha256": "7feacc02ce40cef933268b93ea938a9f358c66afef69ab94203f0b5833402481"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberCd_W_ThIt.woff2",
+      "category": "AzFonts",
+      "bytes": 29632,
+      "sha256": "e6a93f19aa73bf5d4767905363f8dd6b89db7b1a1f8de679ffb3470e6d082404"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberDisplay_W_Bd.woff2",
+      "category": "AzFonts",
+      "bytes": 42832,
+      "sha256": "d47616fdef67cf06b77177104e2ccce9074e55fc3b79cc5e239c0ae6e3cb095a"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberDisplay_W_He.woff2",
+      "category": "AzFonts",
+      "bytes": 45164,
+      "sha256": "df8cea1fb9e5210495150f4af01b23c855211f017ae2c52635692952160f1f85"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberDisplay_W_Lt.woff2",
+      "category": "AzFonts",
+      "bytes": 41808,
+      "sha256": "016144af73ec93199405ed027d05567d10f81563268f7fe5b186f3a8f8142c43"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberDisplay_W_Md.woff2",
+      "category": "AzFonts",
+      "bytes": 43416,
+      "sha256": "356377112e2d16e3ce987907991ce4e4e5e765bb8a09646fad4147a0cdebc0a6"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberDisplay_W_Rg.woff2",
+      "category": "AzFonts",
+      "bytes": 42848,
+      "sha256": "9597120ad0a7a12705ad9bc6bbcb5b41d24a104dc02f517522cfd306081b4985"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberDuospace_W_Bd.woff2",
+      "category": "AzFonts",
+      "bytes": 33720,
+      "sha256": "9a53b4263ceb2ce322bca4055bc77717ebb59c2db4983cbcee56bda341b57791"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberDuospace_W_Rg.woff2",
+      "category": "AzFonts",
+      "bytes": 32388,
+      "sha256": "40eeafcc9887cb252f244fc4aa5ca9e2b12d9acb43c84d70961e7cdb17084e46"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberMono_W_Bd.woff2",
+      "category": "AzFonts",
+      "bytes": 33588,
+      "sha256": "2001ca1c23d6b6d4336ecb7f24d1cd3587fbae988e80cac44efd06b02b0bf7a9"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmberMono_W_Rg.woff2",
+      "category": "AzFonts",
+      "bytes": 32148,
+      "sha256": "211e2615b3c275c2667315f787da656711e1834522b4f9d8d15e48f28e8bb97d"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_Bd.woff2",
+      "category": "AzFonts",
+      "bytes": 65400,
+      "sha256": "fae8d9892169edc72006fbc01c8a55c20c98ddd38f1fb927e817d290f398ca92"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_BdIt.woff2",
+      "category": "AzFonts",
+      "bytes": 63876,
+      "sha256": "e71d85f67d87ca12f8d3f151711761ebb0d2e4e5a1c911280079f65f902479f8"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_He.woff2",
+      "category": "AzFonts",
+      "bytes": 28856,
+      "sha256": "8ae7e9be1eaf0974d9b2f0f5a885cc4a8d8faad854ba6c034cd129056cc56444"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_HeIt.woff2",
+      "category": "AzFonts",
+      "bytes": 29864,
+      "sha256": "6543eb1c8d4be863815868e82f744232e66819abe519ad5d29cf065ea4937e87"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_Lt.woff2",
+      "category": "AzFonts",
+      "bytes": 27920,
+      "sha256": "aff8dae3b2dd2a0fd5c5ce60670cbbca15a1f5bfafcd70d13ad002ef920920f3"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_LtIt.woff2",
+      "category": "AzFonts",
+      "bytes": 29240,
+      "sha256": "823e37b5143b1b90333e54b872bdb8d40b9f12ad98547d30874fa6350d09a9f3"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_Rg.woff2",
+      "category": "AzFonts",
+      "bytes": 65312,
+      "sha256": "e65ef1192cb72824b7740f397d26edf2c7afde2a60b5ec70666042c0eba0fea0"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_RgIt.woff2",
+      "category": "AzFonts",
+      "bytes": 68716,
+      "sha256": "1b6b19a1600659c78596ef180d3b20d70b5fa29bc48e38875e8d663f36d7145f"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_SBd.woff2",
+      "category": "AzFonts",
+      "bytes": 29128,
+      "sha256": "4e14ae65223984cbe2b53fcba1674be264d10b88ff74c1eb7ef5bcde07e213d8"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_SBdIt.woff2",
+      "category": "AzFonts",
+      "bytes": 30404,
+      "sha256": "32f7648c1f7b03df95c62d905614a4c00364d6d1a25e339c488449d9aabe1898"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_Th.woff2",
+      "category": "AzFonts",
+      "bytes": 28356,
+      "sha256": "df1aa214d32d3088403de72076eeaa86492a8466c81e8ab4732ebd513af7889c"
+    },
+    {
+      "path": "AzFonts/Web/woff2/AzEmber_W_ThIt.woff2",
+      "category": "AzFonts",
+      "bytes": 30124,
+      "sha256": "3207d499e717134b09fa4f5586fb9b650890cf0009773af6d928de400b1e6692"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyDisplay_W_Bd.woff2",
+      "category": "AzFonts",
+      "bytes": 34876,
+      "sha256": "7b382207b602097df9ce26160eb596aa3c014e4034d89000e446c92fa4084031"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyDisplay_W_BdIt.woff2",
+      "category": "AzFonts",
+      "bytes": 40212,
+      "sha256": "597f67d8c1abac5f6d364b473ed7a4eddc4778f0a249a8ef57efe3a5218445be"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyDisplay_W_It.woff2",
+      "category": "AzFonts",
+      "bytes": 39628,
+      "sha256": "1bbb039eb712908082941bbe3d85684ede4d37f3909fecf2bc3d356579c2653f"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyDisplay_W_Rg.woff2",
+      "category": "AzFonts",
+      "bytes": 34324,
+      "sha256": "fff21e31834c225e109e876daa4bf9ac15f77707e5cff814ee50cac8fd4324d5"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyLCD_W_Bd.woff2",
+      "category": "AzFonts",
+      "bytes": 167820,
+      "sha256": "c6494160e2e68ecb8726273abf195fc2b5ad87892469fcdf556bc9d74ad7baa3"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyLCD_W_BdIt.woff2",
+      "category": "AzFonts",
+      "bytes": 166808,
+      "sha256": "f3304e08619f9cc5864ed1f065b97e8461c53f776b72b74721b3f806ff8282f6"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyLCD_W_Lt.woff2",
+      "category": "AzFonts",
+      "bytes": 40000,
+      "sha256": "6d40cd7181821b42876211f820dcea685390502de4f595703fbfa3b8736a6067"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyLCD_W_LtIt.woff2",
+      "category": "AzFonts",
+      "bytes": 41740,
+      "sha256": "d2af9c1feb2e972e8a46dfa5726b50c2b776333b978997396cdb0944c188af02"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyLCD_W_Rg.woff2",
+      "category": "AzFonts",
+      "bytes": 169000,
+      "sha256": "bda4298f867e4d00ec38a030d51355fdc6cf10ae500e47728d010e9db60f8bd5"
+    },
+    {
+      "path": "AzFonts/Web/woff2/BookerlyLCD_W_RgIt.woff2",
+      "category": "AzFonts",
+      "bytes": 178312,
+      "sha256": "f98ee06cb2de5d6176789a4b566943ac7156463004e64348d32a9fad5af768df"
+    },
+    {
+      "path": "AzLegal/Legal-15.pdf",
+      "category": "AzLegal",
+      "bytes": 5843728,
+      "sha256": "6d44e45371285810f9911697224203fe1886a714cf26f1607013cd0d01f3a470"
+    },
+    {
+      "path": "AzLegal/Legal-7.pdf",
+      "category": "AzLegal",
+      "bytes": 3660992,
+      "sha256": "70b1a85cda8dddf0f9b59a25d42642f13ef360bdd3c19dfd4d191ccb29eadd27"
+    },
+    {
+      "path": "AzLegal/Legal-9.pdf",
+      "category": "AzLegal",
+      "bytes": 4378762,
+      "sha256": "0ae81bf8d6dba46ddc980fc489f83cc00f03d4426c2fa416e0664a8d4c9c8906"
+    },
+    {
+      "path": "AzLegal/Legal-all.pdf",
+      "category": "AzLegal",
+      "bytes": 7661900,
+      "sha256": "70bb47acf87da6517c341031b1c60a1525997f9549224d20c472d65bd92d478a"
+    },
+    {
+      "path": "AzLogo/AS.png",
+      "category": "AzLogo",
+      "bytes": 1983253,
+      "sha256": "a5c01a6563a6a1550a084c60a98d040fd4db19c6fbba51516d4c5517d88c9e06"
+    },
+    {
+      "path": "AzLogo/Abl.png",
+      "category": "AzLogo",
+      "bytes": 1345555,
+      "sha256": "946cde5df6e6e05fd08d7fefe6809164116f9f6c751b0d40a3fdbfc12b3ac616"
+    },
+    {
+      "path": "AzLogo/ab.png",
+      "category": "AzLogo",
+      "bytes": 906230,
+      "sha256": "5366871a8dfd96683ee556b71dfda62dc5fad75d4b8d1ab5cf2ccd53fbfc0750"
+    },
+    {
+      "path": "AzLogo/bb.png",
+      "category": "AzLogo",
+      "bytes": 531202,
+      "sha256": "640ae0e262e7383f5e6c0864d36a055b43c977f1e37017fe16299ccf1e28d223"
+    },
+    {
+      "path": "AzLogo/civil.png",
+      "category": "AzLogo",
+      "bytes": 967584,
+      "sha256": "5771a20dcad7ab9ea381404e9a1132457292d4a3a5351fb8822e8577a59082d7"
+    },
+    {
+      "path": "AzLogo/electrical.png",
+      "category": "AzLogo",
+      "bytes": 1027194,
+      "sha256": "5508f3a86980179a04cdb71eeedce55d01c42aa3facce847a47b81762633a183"
+    },
+    {
+      "path": "AzLogo/end-finishing.png",
+      "category": "AzLogo",
+      "bytes": 1098380,
+      "sha256": "3e8371ad14268c6b0fa980920ce626fd392ddc2980d34dc4f263793e605d43bf"
+    },
+    {
+      "path": "AzLogo/fire-fighting.png",
+      "category": "AzLogo",
+      "bytes": 993490,
+      "sha256": "3786cc7461eb156c2a06dd59b1c73640d578859efbfdf88dd1cd581ae9a39da4"
+    },
+    {
+      "path": "AzLogo/high-end-finishing.png",
+      "category": "AzLogo",
+      "bytes": 822509,
+      "sha256": "052b5bdf408d9f92b19b01324683be1f44a688cdcb29e964541cb3054db0ad55"
+    },
+    {
+      "path": "AzLogo/hvac.png",
+      "category": "AzLogo",
+      "bytes": 1030918,
+      "sha256": "a7c17a27f1dc2730a874d19419d0dd4bb2f5cd3b2d3c05d6dfc391c2c0bf7aa5"
+    },
+    {
+      "path": "AzLogo/landscape.png",
+      "category": "AzLogo",
+      "bytes": 1061244,
+      "sha256": "15d530d38af61a7fc7c5a5450611e776c658aed64c24a396b44b262052acc726"
+    },
+    {
+      "path": "AzLogo/networking.png",
+      "category": "AzLogo",
+      "bytes": 1016673,
+      "sha256": "2e3eb004742d986952d93f35eeecc092d6bb5c473b5fc5bcf081208c348a4832"
+    },
+    {
+      "path": "AzLogo/plumbing.png",
+      "category": "AzLogo",
+      "bytes": 1051795,
+      "sha256": "771b32c742068aa1eafff8df9dcc8dd0ef9ce60e5f6832beed03e45fb33c52d9"
+    },
+    {
+      "path": "AzLogo/smart-home.png",
+      "category": "AzLogo",
+      "bytes": 1053615,
+      "sha256": "123b63373db6b36f742e644b50760286ca67469137c039a74a3e36b79c7cbf72"
+    },
+    {
+      "path": "AzLogo/wb.png",
+      "category": "AzLogo",
+      "bytes": 539273,
+      "sha256": "f9bca47e243330728a46d0c2eb3882e30edb966e28e36598014623c92b5783e3"
+    },
+    {
+      "path": "AzLottie/404-error.json",
+      "category": "AzLottie",
+      "bytes": 120472,
+      "sha256": "72aa193d3e0e50ccda38c0c3e526758890ba78e593d6a3c73a10e877b5a031bf"
+    },
+    {
+      "path": "AzLottie/animation.json",
+      "category": "AzLottie",
+      "bytes": 33800,
+      "sha256": "508a8690401e86c9f54877908460521a3708c07581467e75810a37e559cbdf36"
+    },
+    {
+      "path": "AzLottie/docs.json",
+      "category": "AzLottie",
+      "bytes": 43036,
+      "sha256": "e308656d0c9c589e4dd5123d6d965f7def20a352857e36f0cbda12f6629324c0"
+    },
+    {
+      "path": "AzLottie/index.html",
+      "category": "AzLottie",
+      "bytes": 8041,
+      "sha256": "aca23d4ad8f0b030c5267160e2d5dc7d8da016a20e66ec9bf6ad33130875f470"
+    },
+    {
+      "path": "AzLottie/lottie.min.js",
+      "category": "AzLottie",
+      "bytes": 305543,
+      "sha256": "a0757321f974527bda3cc2593bf56cc7ffe4578421249ced6ae49ffb1c529f90"
+    },
+    {
+      "path": "AzLottie/maintenance.json",
+      "category": "AzLottie",
+      "bytes": 8654,
+      "sha256": "6b2dbbf92ab55d3f50770ce4f094f952554e1eaff86337c19bd0479d46e220c5"
+    },
+    {
+      "path": "AzLottie/shop-blou.json",
+      "category": "AzLottie",
+      "bytes": 448475,
+      "sha256": "96568592d865a30a615e216bb83e06d1aac9c88b0ceddac03ef4159cfb8ce04f"
+    },
+    {
+      "path": "AzLottie/shop.json",
+      "category": "AzLottie",
+      "bytes": 362780,
+      "sha256": "95471ca8c8996a630722e3287b49102045b22616b304ba5908d1da6e1d6f420d"
+    },
+    {
+      "path": "AzLottie/under-construction.json",
+      "category": "AzLottie",
+      "bytes": 219241,
+      "sha256": "92aecaffb809f6097e3a963d4cdfb0f5317b6b76825a51c50ed9a39ade5e5d77"
+    },
+    {
+      "path": "b.png",
+      "category": "b.png",
+      "bytes": 538151,
+      "sha256": "bbde403c8a3ad85df9116fffe650fde7ef1371e34a451101ec5e5defe9d40d21"
+    },
+    {
+      "path": "ib.png",
+      "category": "ib.png",
+      "bytes": 895636,
+      "sha256": "9402ebb9d6934656e62f0616caa055b05910dcf48262fdc2914eec56987dfbce"
+    },
+    {
+      "path": "iw.png",
+      "category": "iw.png",
+      "bytes": 908887,
+      "sha256": "1bb2837875905f153f667cf7bd5fed8f9c9b6ac991aaf78dd4ade3c2861b0526"
+    },
+    {
+      "path": "w.png",
+      "category": "w.png",
+      "bytes": 459995,
+      "sha256": "6743398434fffd9e620b6dc3856a2ddd3a7037cda918678d2524bd641e86d777"
+    }
+  ]
+}
